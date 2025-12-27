@@ -1,0 +1,15 @@
+{
+  "1759419591_2176744970675219965": {
+    "results": [],
+    "errors": [
+      "Booking: No prices found",
+      "VRBO: No prices found",
+      "HomeToGo: No prices found",
+      "Airbnb: No prices found",
+      "Stayz: No prices found"
+    ],
+    "completed": 5,
+    "total": 5,
+    "status": "Scraping HomeToGo..."
+  }
+}
